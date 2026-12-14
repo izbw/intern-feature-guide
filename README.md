@@ -11,7 +11,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="MIT License" /></a>
 </p>
 
-[为什么用它](#为什么用这个-skill) · [它是怎么带你的](#它是怎么带你的) · [避坑示例](#一个例子看懂它的用处) · [快速安装](#快速安装) · [直接抄的提示词](#直接复制就能用的提示词)
+[为什么用它](#为什么用这个-skill) · [实际调用效果](#实际调用效果) · [它是怎么带你的](#它是怎么带你的) · [快速安装](#快速安装) · [直接抄的提示词](#直接复制就能用的提示词)
 
 </div>
 
@@ -41,6 +41,18 @@
    每次需求完成后，帮你把团队的规矩（改哪里必须同步改哪里、统一用哪个工具类、哪些表动前要找谁确认）记到本地个人文件里，**绝不误提交到团队仓库**，同时让 AI 下次给你的建议越来越贴合这个项目。
 6. **不挑工具，一套通用**
    遵循开放的 [Agent Skills](https://agentskills.io/) 标准，一套配置就能直接装到 Claude Code、Codex、Cursor、Antigravity、GitHub Copilot、Trae 等主流 AI 编程工具里。
+
+---
+
+## 实际调用效果
+
+### 1. 刚入职面对十几个子系统大仓：先划清边界，不乱扫源码
+
+![刚入职快速认路模式实际效果](./assets/demo-onboarding.png)
+
+### 2. 接到新需求：只读定位调用链 + 提前拦截事务/并发隐患
+
+![新需求只读定位与防踩坑实际效果](./assets/demo-feature-gate.png)
 
 ---
 
@@ -172,6 +184,7 @@ cd intern-feature-guide
 intern-feature-guide/
 ├── SKILL.md                          # 核心指令与双模式流程控制
 ├── install.ps1 / install.sh          # Windows / macOS / Linux 一键安装脚本
+├── assets/                           # README 实际调用效果展示图
 ├── references/                       # 导读清单、生产红线案例与代码自查手册
 └── templates/                        # 可直接发给产品/导师的沟通与笔记模板
 ```
